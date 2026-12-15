@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/d535d073-89cf-4029-89a6-a857d94a97ce?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # MatrixStuds
 
 ## Description
